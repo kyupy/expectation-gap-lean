@@ -1,10 +1,10 @@
 # A 0–2 norm gap for conditional expectations
 
-**Read online:** [Proof guide](PROOF-GUIDE.md) · [Lean theorem (ordinary and normal)](mathlib-port/ExpectationGapTheorem.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPLAY-FINAL.md)
+The least operator-norm defect of a bounded unital complex-linear approximate retraction onto the embedded von Neumann algebra is 0 if a conditional expectation exists and 2 otherwise. The same dichotomy holds when testing on self-adjoint unitaries, and in the ultraweakly continuous case for concrete inclusions on a common Hilbert space.
+
+**Read online:** [Proof guide](PROOF-GUIDE.md) · [Exact theorem](THEOREM.md) · [Verification](VERIFICATION.md) · [Reproduce](REPLAY-FINAL.md) · [Cite: Zenodo DOI](https://doi.org/10.5281/zenodo.24856654)
 
 **Cite:** kyupy (2026), *A 0–2 norm gap for conditional expectations: Lean 4 formalization*, v1.0.0. [DOI: 10.5281/zenodo.24856654](https://doi.org/10.5281/zenodo.24856654).
-
-The least operator-norm defect of a bounded unital complex-linear approximate retraction onto the embedded von Neumann algebra is 0 if a conditional expectation exists and 2 otherwise. The same dichotomy holds when testing on self-adjoint unitaries, and in the ultraweakly continuous case for concrete inclusions on a common Hilbert space.
 
 Let $P$ be a concrete von Neumann algebra and $j:P\to A$ an injective
 unital $*$-homomorphism into a unital C$^*$-algebra. For a bounded
