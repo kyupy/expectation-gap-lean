@@ -1,0 +1,1500 @@
+{
+  "format": "source-only-git-snapshot-v1",
+  "commit": "d92880f756c49125248f8fabfd04fff0969d3c70",
+  "tree": "e88282220d36b779835ebd6d358787592b710f4e",
+  "truncated": false,
+  "entries": [
+    {
+      "path": "FINITE-TRACE-PROVENANCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf8eb4973fa13e88f706f1fa5dd32af9b968f44a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bffeacbb51dc41020bc0bef805da1b6f9e9b6c9"
+    },
+    {
+      "path": "REPLAY-FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7a140ad54b20af01a9e57ce31019bdf46c2e0da"
+    },
+    {
+      "path": "TriangularSelection.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41de74af1fc42eff6fa6cb1de0af9d0619b9f598"
+    },
+    {
+      "path": "lean-toolchain",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    {
+      "path": "mathlib-port",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "039c29673c5eb8b24305683f898dad6ed7cb6285"
+    },
+    {
+      "path": "mathlib-port/ActualFiniteNormalTrace.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e061ca26e57a882da6c100bf3912db3765ebe34"
+    },
+    {
+      "path": "mathlib-port/BimoduleCompletePositivity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af9dea5f9aaa518fcf23e511690e28b257f6a82a"
+    },
+    {
+      "path": "mathlib-port/CentralCarrierCornerLift.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "274f1dc65723a76d8111ac477b4ea82a39291d3b"
+    },
+    {
+      "path": "mathlib-port/CentralCarrierCoverRow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "674564cd1982eac7a1288f53ad1cf24b6bad15d2"
+    },
+    {
+      "path": "mathlib-port/CentralCarrierFinitePrefix.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e8518aa46a5829a8914212dd92b99a6292aef34"
+    },
+    {
+      "path": "mathlib-port/CentralCarrierRowAlgebra.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "723005db96343f6441b5e5ab005aa1e0e74b582a"
+    },
+    {
+      "path": "mathlib-port/CentralOrbitBridge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9438268c873624e82e15f024d178153b16c897c"
+    },
+    {
+      "path": "mathlib-port/CentralSupportColumns.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78f9431edb1561db750baa678d5e258b18ae9bc2"
+    },
+    {
+      "path": "mathlib-port/CentralSupportSOT.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63fddbeb60187a6142ccfe29b6cde4664a9123b8"
+    },
+    {
+      "path": "mathlib-port/ColumnAveragingContinuity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3d903203e7101708513f1e10ab4b08ff6fef3e1"
+    },
+    {
+      "path": "mathlib-port/ColumnAveragingSemigroup.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6951532da5981f121728ad54e73b7101b821cc9"
+    },
+    {
+      "path": "mathlib-port/ColumnLocalization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7596b6450ef3c5a0475cc273561cc327bdb3183d"
+    },
+    {
+      "path": "mathlib-port/ColumnOrbitCompactness.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1884130fd72a8f264fa1f3049dfb88d408d526b0"
+    },
+    {
+      "path": "mathlib-port/ColumnRectangularBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90f8b2d6ea4d9e656a427e94037a467e37840f17"
+    },
+    {
+      "path": "mathlib-port/ColumnResidualWOT.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "858c52211698f9295e879c81e19aab1a8cde80f0"
+    },
+    {
+      "path": "mathlib-port/CommonExtractionLimits.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6feb795a56f9b5e2907b7ee1b9e345aee87c5d4d"
+    },
+    {
+      "path": "mathlib-port/CommutantCyclicity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "370cda28add8d742d47561d8f09bc13ebf514dc8"
+    },
+    {
+      "path": "mathlib-port/CompactOrbitFixedPoint.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cf2e951abee2863aa100855986229f171e18a35"
+    },
+    {
+      "path": "mathlib-port/CompactOrbitRadius.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1719fe4ed002a6097580df85b586187a59ef6844"
+    },
+    {
+      "path": "mathlib-port/CompactPointwiseOperatorMaps.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "389e9c2379914e727c1f3c145f5630e6e972dc12"
+    },
+    {
+      "path": "mathlib-port/ConcreteCornerAlgebra.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "253f498845d04e163b0eed9d55a2d29f6d844023"
+    },
+    {
+      "path": "mathlib-port/ConcreteEffectBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c38153a304cc5e193c9d98d0d5957a8e3a5c2ee"
+    },
+    {
+      "path": "mathlib-port/ConcreteFiniteVectorSupport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb45447675b7b2ed907c3b4475dbafc322f459d6"
+    },
+    {
+      "path": "mathlib-port/ConcreteNormalJordan.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9c54c5ec5f1a345efe182efc65e5152572dc8df"
+    },
+    {
+      "path": "mathlib-port/ConcretePinchContraction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ace4ee7d4002082cc9d4539efc4a08071bd51963"
+    },
+    {
+      "path": "mathlib-port/ConcretePositiveOrderNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19b8ceb308b4557c9de54bd05437fcfed4b7b701"
+    },
+    {
+      "path": "mathlib-port/ConcretePredualApproximation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "399334e66a1bb474f7b2bdc4f6c37315e857e324"
+    },
+    {
+      "path": "mathlib-port/ConcretePredualConjugation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "289194adf533aa0632c4d67ba2458b7db4c1eb7c"
+    },
+    {
+      "path": "mathlib-port/ConcretePredualDuality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "677ce685e1750fad9f8c4878023cc1928aaa2da9"
+    },
+    {
+      "path": "mathlib-port/ConcretePredualRepresentation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "945776da4167c301a47e42d56ef9883ddc1d5a02"
+    },
+    {
+      "path": "mathlib-port/ConcretePredualWeakTopology.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7029fe33c600984fb278a4e0fe75c99b759842e8"
+    },
+    {
+      "path": "mathlib-port/ConcreteProjectionSystem.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44b3947da56db38dde71d232e916920c81428245"
+    },
+    {
+      "path": "mathlib-port/ConcreteScalarOrderNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7b12d03d847cca0cd8d2933d718d18306884161"
+    },
+    {
+      "path": "mathlib-port/ConcreteVectorState.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ce864a83bf4c3ac21b721bbf71ac7c9cb77ac2e"
+    },
+    {
+      "path": "mathlib-port/ConjugatedEffectOrder.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "542a952a93ab1437fb87f64167ccf60145c831b9"
+    },
+    {
+      "path": "mathlib-port/ConvexOrbitDisplacement.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0c2998104f47d86a990cc55a210a471443a63f0"
+    },
+    {
+      "path": "mathlib-port/CornerCorrespondenceTransport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc3ff5a80eefa2905c5133972a9dc51105a89f18"
+    },
+    {
+      "path": "mathlib-port/CornerFixedVectorExtension.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d84597201c9969149d4dbf1c51d32f120d9f179"
+    },
+    {
+      "path": "mathlib-port/CubeRootOrientation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8ce21cf86634a59200abfe647bae3ade444871e"
+    },
+    {
+      "path": "mathlib-port/DecreasingEffectsConverge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79de0e6935f79b410b87eaedab205bcec2e64278"
+    },
+    {
+      "path": "mathlib-port/DistinctEntryNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c78caa0069916337c2b3f3f188b32138fa93884"
+    },
+    {
+      "path": "mathlib-port/DistinctExtractionWindows.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68486668f950bb6021607a6ab4684b9698fd107f"
+    },
+    {
+      "path": "mathlib-port/DominatedGNSForm.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a361f4cd17fff2685235ea41f7277229ade467a"
+    },
+    {
+      "path": "mathlib-port/DoubleFoldSubcut.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5409376d7333a3bc2a9fe788e22f7f8a0914c9b7"
+    },
+    {
+      "path": "mathlib-port/EffectFloorOnInclusion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8df0d8c52be3b873f3ba1c09352feaa5a9ab26ca"
+    },
+    {
+      "path": "mathlib-port/ExpectationGapAssembly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a2774f6588f8960621519a75783346d115a9cd0"
+    },
+    {
+      "path": "mathlib-port/ExpectationGapStatement.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd226e316c4e487032a9d39d8f1a7563c03e50d6"
+    },
+    {
+      "path": "mathlib-port/ExpectationGapTheorem.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1767fee02bfb5d8839e17f6f0bee7451e96fd67a"
+    },
+    {
+      "path": "mathlib-port/FaithfulRetractionCorner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0555d05e8cc708164bc0417f3f7a53c6cb54c46d"
+    },
+    {
+      "path": "mathlib-port/FaithfulRetractionLocalization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8dd8c25ac79f300a9d392f936178a30d7f32735"
+    },
+    {
+      "path": "mathlib-port/FiniteBranchAssembly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "618e2bc6da395ba8f1bd4c61fec12e41b6ebc669"
+    },
+    {
+      "path": "mathlib-port/FiniteCoarsePartition.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25a17a1316ebf82287b4dc4f03d2fa31d9669e1f"
+    },
+    {
+      "path": "mathlib-port/FiniteCornerUnit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76e3715673960adea949725635014654f762908d"
+    },
+    {
+      "path": "mathlib-port/FiniteCornersHaveNormalTrace.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e95101c1cd3fd943c7516c1318febb3c7dcc4f40"
+    },
+    {
+      "path": "mathlib-port/FiniteIncreasingComparison.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8912d4bade72656bffff5365707c25cb7763578e"
+    },
+    {
+      "path": "mathlib-port/FiniteProjectionMatching.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d606015202a66603bf6baed7c349d06e33a839a4"
+    },
+    {
+      "path": "mathlib-port/FinitePullbackPinch.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7983bb02a47a842df61ef3bb5f047415dc60bcd1"
+    },
+    {
+      "path": "mathlib-port/FiniteSingleCutBridge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78bee18d4d2b5b9efb012617f32dce9a542b1abd"
+    },
+    {
+      "path": "mathlib-port/FiniteStepEffects.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1a5ea7cee05503a3675b4651fd6609ac2ef718e"
+    },
+    {
+      "path": "mathlib-port/FiniteTesterEnsemble.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b60a8b4ac417336808a5eca9f3d900ddfea2df5"
+    },
+    {
+      "path": "mathlib-port/FiniteTraceFromNormalHull.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d8d37c3a0f19b02ae0f26916cefd0e9811e35da"
+    },
+    {
+      "path": "mathlib-port/FiniteUnitaryExtension.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51f69f4d638eef60d263dfca9978f30853d760db"
+    },
+    {
+      "path": "mathlib-port/FixedStateEnsembleTransfer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18198a214b10dd55f1df420863130f43d67d2499"
+    },
+    {
+      "path": "mathlib-port/HermitianSymmetrization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88e8db26416ee2c4e0f0ae83c757154a40146f94"
+    },
+    {
+      "path": "mathlib-port/HilbertPinching.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f7bc9b6c8a637fd0f349b12a2552f55e49cef7c"
+    },
+    {
+      "path": "mathlib-port/InfiniteProjectionCorner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48f93df4ce94b901d3eb337c12649e16c6032f2b"
+    },
+    {
+      "path": "mathlib-port/InvariantStateTrace.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33fa022d8e4e47dfa74818263879723481246a9e"
+    },
+    {
+      "path": "mathlib-port/IsometryMatrixTransport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4876ac23b3ec468baa357e1daeb5cc619e5d7d6c"
+    },
+    {
+      "path": "mathlib-port/JordanSupportedPolar.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed76fa9ad4a7f4ffa000881b3a55d23f3af80df1"
+    },
+    {
+      "path": "mathlib-port/LiteralCornerInclusion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "150a4f50ccfdc889d08af98f2a25647226614fce"
+    },
+    {
+      "path": "mathlib-port/LiteralCornerTester.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acd245dd928aab9c5ce77c391c75c20d55629bff"
+    },
+    {
+      "path": "mathlib-port/LocalProjectionDominationDecay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "850a06e492eb0d8533cd50c26a18ba7bac14aaf6"
+    },
+    {
+      "path": "mathlib-port/LocalizedColumnBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddef1650de0d64b94bc0ee2bdf42dbd7ffd3b077"
+    },
+    {
+      "path": "mathlib-port/LocalizedRightModularity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83eca87eebf84684e1723211170d50d47c4e0070"
+    },
+    {
+      "path": "mathlib-port/MinimalCompactInvariant.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "310dffa1b29bdbfa2ebaeff207f3f979d427990e"
+    },
+    {
+      "path": "mathlib-port/MinimallyInvariantOrbit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68319671ad3095e69b020a110fb1762b5820e76d"
+    },
+    {
+      "path": "mathlib-port/MixedCornerExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c700a3f508a36c51a5b1c7a0f3fde8893ff40ef"
+    },
+    {
+      "path": "mathlib-port/MixedExpectedCutGeometry.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "296cc1692a5dc4a4dfeb65920ae388affa194ba3"
+    },
+    {
+      "path": "mathlib-port/MixedFiniteTester.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32e2b0277c5e0998b6026d48ba63a6add8f4ef08"
+    },
+    {
+      "path": "mathlib-port/MixedLocalNormalResult.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5cd7476def33d21da70b6dc4222012861274cd9"
+    },
+    {
+      "path": "mathlib-port/MixedLocalSubcuts.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f3251d24efa61d2a8cc520170975e84c966f2da"
+    },
+    {
+      "path": "mathlib-port/MixedProperSubcut.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1f0d17ab8f48e2e1b77d008b589dadebe73add4"
+    },
+    {
+      "path": "mathlib-port/MixedProperTester.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "547d14a8826c4cef421322124c9aa46290dfa000"
+    },
+    {
+      "path": "mathlib-port/ModularGaussianConvergence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d198d59070e6c427ccfdbf28087a1bb3cace174d"
+    },
+    {
+      "path": "mathlib-port/ModularGaussianKernels.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "030414ce5ec6c2d3eb0c36c4f13d28f708c08c98"
+    },
+    {
+      "path": "mathlib-port/ModularGraphCoreSmoothing.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d91c26f68fc14f7232377a007ce856368802b750"
+    },
+    {
+      "path": "mathlib-port/NestedExpectedBelow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "524d057cd091fabc5070b96951bd0454622b1c14"
+    },
+    {
+      "path": "mathlib-port/NestedFoldDiagram.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e5a139a6de6273654bd170896690f492bd78c50"
+    },
+    {
+      "path": "mathlib-port/NormalAveragingLimit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e471c20820104bbc40642fae8a30b64dfa529570"
+    },
+    {
+      "path": "mathlib-port/NormalAveragingRowBound.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f59aead8fa66a95808d02561dd2c0c50963f71fa"
+    },
+    {
+      "path": "mathlib-port/NormalAveragingScalarWindow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b514c06c1ed0f266de096f9fbb7ea5be70fd01cf"
+    },
+    {
+      "path": "mathlib-port/NormalAveragingUniform.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad51468d0d2fb5be0a44c4767f7bc26dadde05ae"
+    },
+    {
+      "path": "mathlib-port/NormalCoefficientSupport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74be35d7b855dd80b0390477b699fe1e8de0b50f"
+    },
+    {
+      "path": "mathlib-port/NormalCornerTesterCore.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b67382b445a1ba76161e5b29fe36c83feef6dbd0"
+    },
+    {
+      "path": "mathlib-port/NormalEndpointUpper.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e647e833cbc4580596c72055522dcaff1db0f17a"
+    },
+    {
+      "path": "mathlib-port/NormalExpectationTransport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bb50edc08bb89d841070a3741931bf84b53b83c"
+    },
+    {
+      "path": "mathlib-port/NormalFoldEquivalence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b31e6b1822a42bcb7bdfb0c278c1fab427973ce9"
+    },
+    {
+      "path": "mathlib-port/NormalJordanCompression.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad3d9e5c396793b46707ee89e082a40870645740"
+    },
+    {
+      "path": "mathlib-port/NormalJordanOrderBridge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53220c91136e9c50dac90ba8700946446cf96165"
+    },
+    {
+      "path": "mathlib-port/NormalPositiveSupport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99bf16081e7e8102267594e297026db7e97494d8"
+    },
+    {
+      "path": "mathlib-port/NormalTesterBounds.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56130a161d551987fb10765e2c729329dc422752"
+    },
+    {
+      "path": "mathlib-port/NormalityFromProjectionDecay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f43716a1e7757abb95b5e6027a376dd4a0812d8"
+    },
+    {
+      "path": "mathlib-port/NormalizeBimoduleExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51ac209e83959c1252946e4e71d19b8171c78c43"
+    },
+    {
+      "path": "mathlib-port/NormalizeNormalExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd6e959b1b6f99b9f7a7150fdc7592d8d640db4e"
+    },
+    {
+      "path": "mathlib-port/OneSidedInclusionAverage.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8ae88577fc7c2fe56bab121ce88805ac8b23652"
+    },
+    {
+      "path": "mathlib-port/OneSidedModuleAverage.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d573dc342c05a0c48b3800f9a3dcde748227fc9"
+    },
+    {
+      "path": "mathlib-port/OperatorTelescope.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dac6b74c445bc4f2aed3983f1e4b963ff4fec4b4"
+    },
+    {
+      "path": "mathlib-port/OrdinaryCentralCorner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ca6edb02fd3679939d085856785ccdacb855dc6"
+    },
+    {
+      "path": "mathlib-port/OrdinaryCornerDefectTransfer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bac63faceac1fb4a231c758b91cfecf45452355"
+    },
+    {
+      "path": "mathlib-port/OrdinaryCornerInclusion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "166afaefb3c344102ac23553403068d11fe45b90"
+    },
+    {
+      "path": "mathlib-port/OrdinaryDefectTransport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9f7491e430ad69b13dedf639f560c796ab93b8"
+    },
+    {
+      "path": "mathlib-port/OrdinaryExpectationPullback.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d85022104c0b2632b067f637753f365961ec9c8"
+    },
+    {
+      "path": "mathlib-port/OrdinaryKernelSupport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b46daf4c7e92b920fd9b4dbf82f1c216eb72479e"
+    },
+    {
+      "path": "mathlib-port/OrdinaryLiftedDefect.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1a5319f97c0cfcbba2bc458685d4318db7d2c8b"
+    },
+    {
+      "path": "mathlib-port/OrdinaryMapExtension.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4c7d3187be289e371f5c96718bdb68514ead566"
+    },
+    {
+      "path": "mathlib-port/OrdinaryNormalQuotient.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "738be670333dbd930662d2329708fffb6330fd2b"
+    },
+    {
+      "path": "mathlib-port/OrdinaryScalarExtension.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad4fa3f91c9e6c58cfe2492748d0d535abb1fdf6"
+    },
+    {
+      "path": "mathlib-port/OrdinarySelfAdjointDensity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9711c60c9c00d04e16ac029acd3c24904e8bb2e"
+    },
+    {
+      "path": "mathlib-port/OrdinaryStateLift.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe6943431dcd076659db2cf7156cc224aed7f820"
+    },
+    {
+      "path": "mathlib-port/OrdinarySymmetryLift.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dca91923a62da1f1b98a689f1456f859a8b58932"
+    },
+    {
+      "path": "mathlib-port/OrdinaryUnitalCornerTester.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b4445897b0a95d0b46b4758e913f21317295522"
+    },
+    {
+      "path": "mathlib-port/OrthogonalPartialIsometrySum.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd9e3314c7cf9ebe7bf47eea2b86f0c576435f30"
+    },
+    {
+      "path": "mathlib-port/OrthogonalStack.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f347a75611b5137a28cec666655e97ddb8f986a6"
+    },
+    {
+      "path": "mathlib-port/PhaseTwirlEffect.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a57daab15c9aa8fe6d1b0922586e430c4817decf"
+    },
+    {
+      "path": "mathlib-port/PinchRefinementContradiction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a417f4519f9c7aa7f2f4e13dd7c047fb2c4c962"
+    },
+    {
+      "path": "mathlib-port/PositiveCompressionDecay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "307c65a1d3d6c862a035d77ce875f572e2b9653a"
+    },
+    {
+      "path": "mathlib-port/PositiveFaithfulTail.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "671f77a8ab9c4765bf2fc40b37ab64d31b3f70fe"
+    },
+    {
+      "path": "mathlib-port/PositiveFunctionalDominance.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "282a9e6549ef110cb8f4ed7d70caf31e97252470"
+    },
+    {
+      "path": "mathlib-port/PositiveOrthogonalCoverDecay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c91b4a628e6652ea1aeb5b950d5ae776878f590"
+    },
+    {
+      "path": "mathlib-port/PositiveSignCompression.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c58f9364a48f87dec6b2792107c6c75780471fa"
+    },
+    {
+      "path": "mathlib-port/ProjectionAdditivityAdapter.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d53f7cb7529552ea74ad81a21223e00fa3a9f41"
+    },
+    {
+      "path": "mathlib-port/ProjectionCompleteAdditivity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ec3d5d32b53485acf4d2df55083bf4f156e9f15"
+    },
+    {
+      "path": "mathlib-port/ProjectionCornerCases.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2676b7037ea057106dc8b15cfe875efcb9e69fc4"
+    },
+    {
+      "path": "mathlib-port/ProjectionDominatedCover.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09d726eae53d3f991b68a9ab18ced6872eaad156"
+    },
+    {
+      "path": "mathlib-port/ProjectionDomination.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48519dff4dd9cc6f9ceea902fb522aedfdf56b09"
+    },
+    {
+      "path": "mathlib-port/ProjectionJoinComparison.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b5b64f3dff27e531fcb1956983fd3bd9e0964cb"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteBimoduleRetraction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0b9d4868dca83f303b0e40a15ec421df6a462f0"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteFaithfulExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae3738141e69d9a897294976e88f94bb7d4a51af"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteFloorExtraction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25d10e9a5e5b81de2f4c8288ad9e151803cfb83c"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteLocalExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fde996fb9e1f0233a178220f396f3895f93b4826"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteMatrixCorner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "befcd86e77ff3886b77a7b260dace5f756b31f63"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteNormalExtraction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1646edd6325ee694d888686fbbaa691423845cb4"
+    },
+    {
+      "path": "mathlib-port/ProperlyInfiniteTesterFloor.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0b16808d949b2d8d31a2cf981eda54fd755d4e9"
+    },
+    {
+      "path": "mathlib-port/RectangularObservation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0479625e382d1bc5073486f482196367cee36b2e"
+    },
+    {
+      "path": "mathlib-port/RelativeSignCommutation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28e06e95714452ea3a299b1706d75a8bad95e757"
+    },
+    {
+      "path": "mathlib-port/ReplicaDiagonalEstimate.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dda9205695301b7a31659d181e3ca20fb254e120"
+    },
+    {
+      "path": "mathlib-port/ReplicaFloorLimit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "111ec368e6e86d0fbca5b60d0bd9553b344e7f53"
+    },
+    {
+      "path": "mathlib-port/ReplicaMatrixCompression.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5be2d0b2b393faf2d214c85f7bd9cba254ec1ac5"
+    },
+    {
+      "path": "mathlib-port/ReplicaOperatorFloor.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a89618d28c26ba29c9227cf9cb9bcf86189a8f2"
+    },
+    {
+      "path": "mathlib-port/ReplicaPhaseFloor.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014d668a8915b6cb70d234f2e0953ed622b9ab95"
+    },
+    {
+      "path": "mathlib-port/ReplicaReversal.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "167da9786f2d6a3b045e06ec05c725d611a5e9b3"
+    },
+    {
+      "path": "mathlib-port/ScalarJordanExistence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254a171c2e223b907ddc60e8f701272580e78e5b"
+    },
+    {
+      "path": "mathlib-port/ScalarStateWitness.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47b59aed0fbae37df680cccad1b58cd5756ea20d"
+    },
+    {
+      "path": "mathlib-port/SeparableWeakFixedPoint.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c8bf4987aec57b51fe78b9674f15bc34a00f47c"
+    },
+    {
+      "path": "mathlib-port/SigmaFiniteProjectionCorner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7153c4a1154f702505bf2c73538a86f5c2383887"
+    },
+    {
+      "path": "mathlib-port/SignedBimoduleCentralCap.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2b2ab74cc3fecd5b69b66af320cc7e1a0ba0914"
+    },
+    {
+      "path": "mathlib-port/SignedConcreteTransport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10d6ea803c76552863f6450e24ac57d9df782418"
+    },
+    {
+      "path": "mathlib-port/SignedMatrixExtraction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "719dfe4f5dbbff5ba244c0a77b62f36c7f75d838"
+    },
+    {
+      "path": "mathlib-port/SignedRefinementStability.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c697231c0af9075d8c11004ae364c5ac7412df94"
+    },
+    {
+      "path": "mathlib-port/SpectralEffectDensity.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac6937178d1e7168626f687b8619dccff009ae0c"
+    },
+    {
+      "path": "mathlib-port/StateCentralizerDominance.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6817919174981c464839dcf20b404ea6c7fb9d73"
+    },
+    {
+      "path": "mathlib-port/SupportPowers.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7e017c75cd73678375daf6af3fddc62a8375716"
+    },
+    {
+      "path": "mathlib-port/SymmetryProjectionFloor.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d83ec861b35d4abb75fdbc6cbd743bd11bee904"
+    },
+    {
+      "path": "mathlib-port/TracialGNSCompression.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53426ccbe47c676f7b88fc0647eac9bcb5d4379f"
+    },
+    {
+      "path": "mathlib-port/TriangularSelectionFilter.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c666086910bd06650c1f4e257fedf8fc4458b3df"
+    },
+    {
+      "path": "mathlib-port/TwoSidedFloorTransfer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6fb6dde6c203f775acf27b1079a523c3318d2c9"
+    },
+    {
+      "path": "mathlib-port/TwoSidedUniversalAverage.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51d814043adb87b4a8a88ddb9dd2bb362cb89eab"
+    },
+    {
+      "path": "mathlib-port/TwoSidedUniversalNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c6af74619592f36f9d9a20ec523472d3e651106"
+    },
+    {
+      "path": "mathlib-port/UltraweakOperations.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e64481835f7ee6a795b074c1dd403f6f605678dc"
+    },
+    {
+      "path": "mathlib-port/UnitaryDualAction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68d1891521a7e220e6c4b3414ffc8f7359f771d4"
+    },
+    {
+      "path": "mathlib-port/UniversalRestrictionEnvelope.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbdb38c62311137afd9aa1e0a3059fcab477b38b"
+    },
+    {
+      "path": "mathlib-port/UniversalStateGNS.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0011b409415bb10ea56ac2d44b21cd06a55d9a9"
+    },
+    {
+      "path": "mathlib-port/WOTCompact.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02b07d77a020290bdcdad901d28bfb174f8d0d34"
+    },
+    {
+      "path": "mathlib-port/WeakFixedPoint.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68811f2780d7e3679f19d6e8a3c423b09c213918"
+    },
+    {
+      "path": "mathlib-port/WeakOperatorSmearing.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbd2aa52b22f97ad6e6e360dc2c3fa077fc63be9"
+    },
+    {
+      "path": "mathlib-port/WeakOrbitCompactness.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bec243c1881509e45b56896e0459433ebfa42448"
+    },
+    {
+      "path": "mathlib-port/WeakStarStateOrbit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a4434336556a2020716e69fee2e04adfc56d95"
+    },
+    {
+      "path": "mathlib-port/WeakSubmoduleEmbedding.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e497c4df6338ecb37d94091149e07fc6b4d41ffa"
+    },
+    {
+      "path": "mathlib-port/YeadonProjectionHull.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca45328d1c73f85c36c75572e6285a67038b5528"
+    },
+    {
+      "path": "mathlib-port/YeadonProjectionNull.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3cfd9d36966a48d306f92a875f1e39426190cda"
+    },
+    {
+      "path": "mathlib-port/YeadonUniformProjectionDecay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c9b663c8c8b9e2f7957c300a879ee3b711c8cb2"
+    },
+    {
+      "path": "mathlib-port/hilbert6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "18dd3e45e7ef2ff6116433609e8a9c6da11722bc"
+    },
+    {
+      "path": "mathlib-port/hilbert6/AnchoredCentralSupportRow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fda9a09636f5f0e3a5989c15daa50e83b752aac2"
+    },
+    {
+      "path": "mathlib-port/hilbert6/BoundedSingleAxisMatrix.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c808a9f856331fecd47abbdc3ec5152a664f8dd"
+    },
+    {
+      "path": "mathlib-port/hilbert6/BoundedWOTOperatorNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a686af1c13452b98f9a35e0a0ac4aca5166857e"
+    },
+    {
+      "path": "mathlib-port/hilbert6/BoundedWOTScalarNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3354e85da9e151f0e65cee27e5315cd86974363a"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierAmplification.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1e39670c7a364000c58df3e69bacd98945680e6"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierAssembly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bdc4110bfaba6c8523260ad247ca7b9db386e43"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierCoefficient.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32cf6248c364b0f8215bfa31d101836f8dc81262"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9504678729fcc636b64d43478d3d9f84208b624f"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierGlobalAssembly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0001fe38ab9a87f55a6c29ea635ff9ef374a8078"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierGluing.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2eb70432b299784244e6f1cbbe5b3c2c64c4396"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralCarrierNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c0f4a22dc969fb215817922f4dce0d2aac78759"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralProjectionAssembly.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf6b843353824063ba545e2cfb989c5ef5c06db3"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CentralProjectionSupportLift.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd9edac029541a33c23885f16fc0381674ea1fa9"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ConcretePartialIsometryRow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9d54239776a41fa7b86a9648e9c219a49472742"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ConcreteSingleAxisAction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "772e5658debb0f68b84644454874b7be57bf8959"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ConcreteSpatialLeft.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed5f1b8e2759f302dd5f4a04e497e06ebeb4b7f5"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ConcreteTomitaEffect.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9445434304862f5a9fd594692988c71c8bb724c3"
+    },
+    {
+      "path": "mathlib-port/hilbert6/CornerExpectationAdapter.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3634a0b929426c66ce650f5ac0b8c0f70d63972c"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FaithfulCornerGNS.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3b6d607ad4246a28e0e2d0d6bbdb3a168fa8708"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FaithfulFiniteMatrixAmplification.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5437b86fb0aab40e0c0f65f18531e3ec665175b4"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FaithfulPartialIsometryRow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44f7b051c8e7b5209a6a36b2c137ce40df32c9ca"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FaithfulPolarSign.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "412417bc119b4a3e3469e25f87d9a2c4af080ef3"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FaithfulRetractionExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c5f088dcd2c828f3453646e95ee80784fa5ae6"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FiniteBranchCornerExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7b59f70fc349c27084fd03a58faba51f77232a9"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FiniteBranchLocalResult.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c79d6a2afc109904cded78127f953ade4a029019"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FiniteBranchSingleCut.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61fa9b35dbc1d8890aa389432b6256b049879809"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FiniteBranchSymmetryTrace.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53a02e7d5f7912a9844cc6c3334ac929b95f838d"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FlattenedTraceCorner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e4689d4e7c2fbcae773a3a913d426fb7fdcca37"
+    },
+    {
+      "path": "mathlib-port/hilbert6/FoldExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a51c975f465f17cc35d578bdcac231297c241a8"
+    },
+    {
+      "path": "mathlib-port/hilbert6/GaussianSpectralFubini.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3f8dca77737907b2f65e3deb08f0e2da95e35b4"
+    },
+    {
+      "path": "mathlib-port/hilbert6/InducedNormalCorrespondence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ab43d26d453134f5e586e35451781d9a182625b"
+    },
+    {
+      "path": "mathlib-port/hilbert6/LiteralOrdinaryAdapter.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a212c658de95947a5852c660d913a1f261a4a9fd"
+    },
+    {
+      "path": "mathlib-port/hilbert6/MathlibGNSFixedModel.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6e545137eceface0671e4c00423ff20c7fe152c"
+    },
+    {
+      "path": "mathlib-port/hilbert6/MathlibGNSTomitaClosure.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d7df7cd30510c63d01ccc3fb941229027a6bda0"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ModularCyclicShift.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6149f1b119e9ddd282fb5b1dd14a82f02486c58"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ModularGaussianPVM.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68010d0a13c8a8fee6ed69ccc7dbe530699c1ec3"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ModularKMSCyclicCore.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c523d6b09b611d4e6b9455824145d964be6d839e"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ModularKMSGraphTransfer.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d86e78b1a079645c20750817b6dd110f98051c56"
+    },
+    {
+      "path": "mathlib-port/hilbert6/ModularSignedGraphFixed.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e5fc76af685b944a5383bac80180c131df65a1b"
+    },
+    {
+      "path": "mathlib-port/hilbert6/NormalCornerFolding.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba279462a5134dce46d935716c5227db8c18c1ad"
+    },
+    {
+      "path": "mathlib-port/hilbert6/NormalGNSKaplansky.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "856b879d31dca3226ee749289c1aa5f7d19c849b"
+    },
+    {
+      "path": "mathlib-port/hilbert6/NormalGNSRange.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63e7d692f9de5fbfa810c0dd1d68db70302a8bf7"
+    },
+    {
+      "path": "mathlib-port/hilbert6/NormalGNSRowTransport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a49108a335154c7ec305fde30196d60de2eb66a"
+    },
+    {
+      "path": "mathlib-port/hilbert6/NormalModularGrid.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9812e55ff1e6bd908a48b660815a53c8eb70d28c"
+    },
+    {
+      "path": "mathlib-port/hilbert6/OrdinaryKaplansky.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f975dc809beac88f127b4c4234e966249a24528"
+    },
+    {
+      "path": "mathlib-port/hilbert6/OrdinaryThresholdFromLiteral.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73198e139ba1279833baa85321e582f4c355017e"
+    },
+    {
+      "path": "mathlib-port/hilbert6/OrdinaryThresholdReduction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "737c9f362c44305017100bd7f53d88e20eb2767f"
+    },
+    {
+      "path": "mathlib-port/hilbert6/OrdinaryUniversalEnvelope.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63435604cc9b0adbfd798a1c4475cc0f74f877d5"
+    },
+    {
+      "path": "mathlib-port/hilbert6/PositiveGraphAntiIntertwiner.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f105c952d1b6266501df4adb93ceb2aea4f531c"
+    },
+    {
+      "path": "mathlib-port/hilbert6/RelativeJordanCommutation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0aedd60f07311ae3fbac0d16ba33f6bc92e27a0"
+    },
+    {
+      "path": "mathlib-port/hilbert6/RelativePolarSupport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f43b7f8a7936a9f81acb80064bcc0187e56747fa"
+    },
+    {
+      "path": "mathlib-port/hilbert6/SpatialCornerCut.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c92598ace3fa2c9d047e563c66fc8782abb24024"
+    },
+    {
+      "path": "mathlib-port/hilbert6/SpatialCornerNormality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45dcd5881cd164cc0689c8c79855e777c35f1902"
+    },
+    {
+      "path": "mathlib-port/hilbert6/SpatialModularPair.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db2e858292604d1db81e6c0411aef529a22546cc"
+    },
+    {
+      "path": "mathlib-port/hilbert6/SpatialOppositeAction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60cccc400435ee2db1dbf3cf0d36fb9eb657c0a9"
+    },
+    {
+      "path": "mathlib-port/hilbert6/TraceCornerFoldingAPI.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dca31d231b2b838bb396237e435ec5e962ef231"
+    },
+    {
+      "path": "mathlib-port/hilbert6/TraceSingleCut.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d66628f80a0c1e41e79df60f26712fac730f5aa5"
+    },
+    {
+      "path": "mathlib-port/hilbert6/TracialGNSBimodule.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42ef79702c0937cc0771a5ffcec63b0d78f993f7"
+    },
+    {
+      "path": "mathlib-port/hilbert6/TransportCutExpectation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e30bc67c62632e5ad2b301cefe6b5a1a542edbbf"
+    },
+    {
+      "path": "replay_final.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a34ec98c211711db7d80288affa365998eef773d"
+    }
+  ],
+  "commit_payload_ascii": "tree e88282220d36b779835ebd6d358787592b710f4e\nauthor Source snapshot <> 946684800 +0000\ncommitter Source snapshot <> 946684800 +0000\n\nSource-only release snapshot\n",
+  "archive_sha256": "d4e732c01c036ccee3f4314a1d88ebb726df2c148322dcd3030304f98e8dc1da",
+  "archive_bytes": 1880287,
+  "file_count": 246
+}
