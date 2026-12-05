@@ -1,6 +1,6 @@
 # A 0–2 norm gap for conditional expectations
 
-**Read online:** [Lean theorem (ordinary and normal)](mathlib-port/ExpectationGapTheorem.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPLAY-FINAL.md)
+**Read online:** [Proof guide](PROOF-GUIDE.md) · [Lean theorem (ordinary and normal)](mathlib-port/ExpectationGapTheorem.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPLAY-FINAL.md)
 
 **Cite:** kyupy (2026), *A 0–2 norm gap for conditional expectations: Lean 4 formalization*, v1.0.0. [DOI: 10.5281/zenodo.24856654](https://doi.org/10.5281/zenodo.24856654).
 
