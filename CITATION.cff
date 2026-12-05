@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this proof artifact, cite the archived release."
+title: "A 0–2 norm gap for conditional expectations: Lean 4 formalization"
+version: 1.0.0
+doi: 10.5281/zenodo.24856654
+type: software
+authors:
+  - family-names: "kyupy"
+license: Apache-2.0
+keywords:
+  - conditional expectation
+  - operator algebras
+  - von Neumann algebra
+  - Lean 4
